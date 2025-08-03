@@ -1,0 +1,8 @@
+# Python
+__pycache__/
+*.pyc
+
+# Frontend
+web-scraper/node_modules/
+web-scraper/dist/
+web-scraper/.env
